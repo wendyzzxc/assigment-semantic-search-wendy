@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+google
+google-genai
+gensim
+faiss-cpu
